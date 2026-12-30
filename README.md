@@ -38,7 +38,6 @@ PC에서 모델을 학습하고, Jetson Orin Nano가 카메라 2대의 영상을
 3. [docs/TODO.md](docs/TODO.md): 끝낸 일과 남은 일, 기업 결정을 기다리는 항목
 4. [docs/web_monitoring_design.md](docs/web_monitoring_design.md), [docs/webmon_howto.md](docs/webmon_howto.md): 모니터링 웹서비스 설계와 실행법
 5. [docs/labeling_guide.md](docs/labeling_guide.md): 자사 영상 라벨링 규칙 (팀원 작업)
-6. [CLAUDE.md](CLAUDE.md): 프로젝트 전체 맥락과 설계 원칙, 진행 현황 요약
 
 ## 시작하기
 
