@@ -1,6 +1,6 @@
 # Phase 1 데이터 감사 결과 (2026-09-23)
 
-원본 표: [outputs/audit/report.md](../outputs/audit/report.md) · 코드 매핑 가설: [configs/class_codes.yaml](../configs/class_codes.yaml)
+원본 표는 감사 스크립트(`python -m src.datasets.audit`)를 돌리면 `outputs/audit/report.md`에 생기고, 저장소에는 올리지 않았습니다. 코드 매핑 가설은 [configs/class_codes.yaml](../configs/class_codes.yaml)에 있습니다.
 
 ## 완료 기준 체크
 
